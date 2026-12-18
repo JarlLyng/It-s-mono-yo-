@@ -1,16 +1,32 @@
 {
   "app": "It's mono, yo!",
-  "mode": "dark",
+  "mode": "light",
+  "ground": "#F7F7F3",
   "accent": "#D0FF00",
-  "out_dir": "1.4.5",
+  "align": "center",
+  "weight": "Heavy",
+  "glow": 0.16,
+  "out_dir": "next",
   "shots": [
-    {"raw": "../website/assets/captures/tour-1-drop.png", "slot": "mac-hidpi", "out": "mac-1.png", "caption_pos": "top",
-     "caption": "Mono that keeps\n*the whole sound*"},
-    {"raw": "raw/2-settings.png", "slot": "mac-hidpi", "out": "mac-2.png", "caption_pos": "bottom",
-     "caption": "The format\n*your sampler wants*"},
-    {"raw": "raw/3-converting.png", "slot": "mac-hidpi", "out": "mac-3.png", "caption_pos": "top",
-     "caption": "Whole folders,\n*no file limit*"},
-    {"raw": "../website/assets/captures/tour-3-done.png", "slot": "mac-hidpi", "out": "mac-4.png", "caption_pos": "bottom",
-     "caption": "Pay once.\n*No subscription*"}
+    {"raw": "raw/1-files.png", "slot": "mac-hidpi", "out": "mac-1.png", "shot_scale": 0.7,
+     "caption": "Stereo in, [mono out]", "subline": "A whole folder at once",
+     "stickers": [
+       {"text": "Stereo → Mono", "x": 0.14, "y": 0.48, "angle": -6, "style": "accent", "scale": 0.9},
+       {"text": "WAV and AIFF", "x": 0.86, "y": 0.72, "angle": 5, "style": "white", "scale": 0.8}
+     ]},
+    {"raw": "raw/2-settings.png", "slot": "mac-hidpi", "out": "mac-2.png", "shot_scale": 0.7,
+     "caption": "The format [your sampler wants]", "subline": "WAV or AIFF, at the depth and rate you set",
+     "stickers": [
+       {"text": "16, 24 or 32-bit float", "x": 0.15, "y": 0.62, "angle": -5, "style": "white", "scale": 0.8},
+       {"text": "44.1, 48 or 96 kHz", "x": 0.85, "y": 0.78, "angle": 5, "style": "accent", "scale": 0.85}
+     ]},
+    {"raw": "raw/3-converting.png", "slot": "mac-hidpi", "out": "mac-3.png", "shot_scale": 0.7,
+     "caption": "Whole folders, [no file limit]", "subline": "Your originals are never changed",
+     "stickers": [
+       {"text": "600 files, one batch", "x": 0.15, "y": 0.55, "angle": -6, "style": "accent", "scale": 0.85},
+       {"text": "Nothing overwritten", "x": 0.85, "y": 0.76, "angle": 5, "style": "white", "scale": 0.8}
+     ]},
+    {"raw": "../website/assets/captures/tour-3-done.png", "slot": "mac-hidpi", "out": "mac-4.png", "shot_scale": 0.7,
+     "caption": "Pay once. [No subscription]", "subline": "No account, no ads, no in-app purchases"}
   ]
 }
