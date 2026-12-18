@@ -10,7 +10,7 @@ An open-source macOS app for **batch converting stereo WAV and AIFF audio to mon
 - **Website:** [itsmonoyo.iamjarl.com](https://itsmonoyo.iamjarl.com)
 - **App Store:** [apps.apple.com/app/its-mono-yo/id6758866918](https://apps.apple.com/app/its-mono-yo/id6758866918?mt=12)
 - **License:** [MIT](LICENSE) — open source.
-- **Price:** $1.99 USD one-time, since 2026-11-01 (no in-app purchases, no subscription, no ads)
+- **Price:** $0.99 USD one-time, since 2026-12-02 ($1.99 from 2026-11-01; no in-app purchases, no subscription, no ads)
 - **Platform:** macOS 12.0+ (SwiftUI).
 
 ## Boundaries: work only in this repo

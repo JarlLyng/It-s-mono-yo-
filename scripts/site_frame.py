@@ -44,7 +44,7 @@ import sys
 import tarfile
 import urllib.request
 
-RELEASE = "v1.35.2"
+RELEASE = "v1.39.1"
 TARBALL = f"https://github.com/JarlLyng/iamjarl-design/archive/refs/tags/{RELEASE}.tar.gz"
 BASE = f"/assets/iamjarl-design@{RELEASE}"
 # What the site loads from the design system. dist/ files are checked against the
