@@ -1,16 +1,31 @@
 #!/bin/sh
-# Xcode Cloud runs this after every xcodebuild action.
+# Xcode Cloud runs this after every xcodebuild action. Only an archive ships, so the rest
+# returns at once.
 #
-# After the archive, upload its dSYMs to Sentry so crash reports arrive
-# symbolicated (#114). Needs SENTRY_AUTH_TOKEN (secret) on the workflow; the token
-# never goes in the repo. Without it, or if the upload fails, the build still goes
-# on (the archive is fine, only the stack traces are unreadable), with a warning.
+# 1. Stop an archive that would ship without diagnostics (#114). iamjarl-diagnostics'
+#    check-dsn.sh fails the build when the archived app's Info.plist has no Sentry URL. It
+#    never prints the DSN. If this fails, fix the SENTRY_DSN secret on the workflow; never
+#    remove the check to get a build through.
+# 2. Upload the archive's dSYMs to Sentry, so crash reports arrive symbolicated. Needs
+#    SENTRY_AUTH_TOKEN (secret) on the workflow; the token never goes in the repo. Without
+#    it, or if the upload fails, the build still goes on with a warning: the archive is
+#    fine, only the stack traces are unreadable.
 
-set -e
+set -eu
 
-[ "${CI_XCODEBUILD_ACTION}" = "archive" ] || exit 0
+[ "${CI_XCODEBUILD_ACTION:-}" = "archive" ] || exit 0
 
-if [ -z "${SENTRY_AUTH_TOKEN}" ]; then
+check="$CI_DERIVED_DATA_PATH/SourcePackages/checkouts/iamjarl-diagnostics/Scripts/check-dsn.sh"
+if [ ! -f "$check" ]; then
+  check=$(find "$CI_DERIVED_DATA_PATH" -path "*/checkouts/iamjarl-diagnostics/Scripts/check-dsn.sh" -print 2>/dev/null | head -n 1)
+fi
+if [ -z "$check" ] || [ ! -f "$check" ]; then
+  echo "error: iamjarl-diagnostics' check-dsn.sh wasn't found under CI_DERIVED_DATA_PATH."
+  exit 1
+fi
+sh "$check" "$CI_ARCHIVE_PATH"
+
+if [ -z "${SENTRY_AUTH_TOKEN:-}" ]; then
   echo "warning: SENTRY_AUTH_TOKEN is not set, so the dSYMs were not uploaded to Sentry. See TELEMETRY.md."
   exit 0
 fi
