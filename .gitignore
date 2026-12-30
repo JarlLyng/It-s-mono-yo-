@@ -77,3 +77,6 @@ CLAUDE.local.md
 .mcp.json
 GEMINI.md
 .github/copilot-instructions.md
+
+# Text that isn't public waits here until the hub has fetched it (AGENTS.md, Boundaries).
+to-hub/
