@@ -45,6 +45,9 @@ playground.xcworkspace
 # The optimized .webp versions used by the site live in website/app store images/.
 /app store images/
 
+# Text that isn't public waits here until the hub has fetched it (AGENTS.md, Boundaries).
+to-hub/
+
 # Secrets — never commit. App Store Connect API keys and env files.
 *.p8
 .env

@@ -32,12 +32,6 @@ No spaces after commas, and no word that's already in the name or the subtitle (
 wav,aiff,sampler,samples,drum,pack,folder,downmix,sum,channel,16bit,24bit,32bit,float,resample,khz
 ```
 
-Left out on purpose:
-- **Other companies' product names** (Digitakt, SP-404, Eurorack, MPC). App Review can reject keywords
-  that use trademarks the developer doesn't own. The description names the samplers in its text,
-  which is where that belongs.
-- **"audio" and "music":** too broad to rank on for an app this size.
-
 ## Description
 
 ```
@@ -103,13 +97,4 @@ https://itsmonoyo.iamjarl.com/support.html
 
 ```
 This update refreshes the App Store listing: a new subtitle and description. The app itself is unchanged.
-```
-
-## Reply to the review of 2026-09-16 (179 characters)
-
-The review: JamesFerrell (US), five stars, "As advertised!", which praises the batch conversion, the
-sample rates and the bit depths.
-
-```
-Thanks, James! Glad the batch conversion and the sample rate and bit depth options save you time. If anything ever misbehaves, Help > Send Feedback in the app reaches me directly.
 ```
