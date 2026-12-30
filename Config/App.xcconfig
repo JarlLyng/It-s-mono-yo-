@@ -1,0 +1,10 @@
+// Build settings for the app target (#114).
+//
+// SENTRY_DSN reaches the app through Info.plist, where iamjarl-diagnostics reads it. Its value
+// comes from Config/Secrets.xcconfig, which is gitignored: ci_scripts/ci_post_clone.sh writes it
+// from the Xcode Cloud secret, and locally you write it by hand. An xcconfig reads // as a
+// comment, so the DSN is written there as https:/$()/<key>@<host>/<project>.
+// Without the file the DSN is empty and the app sends nothing.
+
+SENTRY_DSN =
+#include? "Secrets.xcconfig"

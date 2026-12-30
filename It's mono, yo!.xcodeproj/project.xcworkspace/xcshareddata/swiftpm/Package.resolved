@@ -1,5 +1,5 @@
 {
-  "originHash" : "98ea44209d0bb2401f8d5991fdbb1a40437eadd90693705e08fc89c2b73485d0",
+  "originHash" : "858e7d8c538beec660ec0723d4f675288cb14852567c004167523771cbcd68ad",
   "pins" : [
     {
       "identity" : "iamjarl-design",
@@ -8,6 +8,24 @@
       "state" : {
         "revision" : "78c9164d667e80bfdfdfe01399dccc0043c5fef8",
         "version" : "1.11.1"
+      }
+    },
+    {
+      "identity" : "iamjarl-diagnostics",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/JarlLyng/iamjarl-diagnostics",
+      "state" : {
+        "revision" : "1019e89cd168ea9cdf5076d885aefbaaebef0daa",
+        "version" : "1.0.0"
+      }
+    },
+    {
+      "identity" : "sentry-cocoa",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/getsentry/sentry-cocoa",
+      "state" : {
+        "revision" : "aa91bcf6bd6f383dbc49f38bf785d1d775c4f751",
+        "version" : "9.34.0"
       }
     }
   ],
